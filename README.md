@@ -2,15 +2,29 @@
 
 Joc d’estratègia política en català per a Windows i Android. Funda un partit, recorre les comarques i mira fins on arriben els teus suports al Parlament.
 
-## Descarrega la versió de proves 0.9.0
+## Descarrega la versió de proves 0.10.0
 
-[Windows x64 · ZIP](https://github.com/alsolanes/sobirania-releases/releases/download/v0.9.0/Sobirania-Windows.zip) · [Android · APK](https://github.com/alsolanes/sobirania-releases/releases/download/v0.9.0/Sobirania.apk) · [Canvis i requisits](https://github.com/alsolanes/sobirania-releases/releases/tag/v0.9.0)
+[Windows x64 · ZIP](https://github.com/alsolanes/sobirania-releases/releases/download/v0.10.0/Sobirania-Windows.zip) · [Android · APK](https://github.com/alsolanes/sobirania-releases/releases/download/v0.10.0/Sobirania.apk) · [Canvis i requisits](https://github.com/alsolanes/sobirania-releases/releases/tag/v0.10.0)
 
-[Guia il·lustrada del joc](docs/0.9.0/GUIA.md) · [Partides i còpies](docs/0.9.0/GUIA.md#desa-i-recupera-les-partides) · [Com guanyar crèdits](docs/0.9.0/GUIA.md#necessites-crèdits)
+[Guia il·lustrada del joc](docs/0.10.0/GUIA.md) · [Connecta el núvol](docs/0.10.0/GUIA.md#partides-al-núvol) · [Partides i còpies](docs/0.10.0/GUIA.md#desa-i-recupera-les-partides) · [Com guanyar crèdits](docs/0.10.0/GUIA.md#necessites-crèdits)
+
+## Del PC al mòbil
+
+**Pots començar una campanya a Windows i continuar-la a Android, o a l’inrevés.** El joc envia els canvis automàticament quan tens connexió. També pots seguir jugant fora de línia.
+
+1. Obre **Núvol** a la portada o **Desa → Núvol** mentre jugues. A Windows, prova **Detecta al PC** si tens el client de Nextcloud configurat.
+2. Connecta el mateix compte de Nextcloud o la mateixa carpeta WebDAV privada als dos aparells. Revisa el recompte de partides i prem **Activa i sincronitza** a cada dispositiu.
+3. Deixa la partida en pausa i espera **Al dia**. A l’altre dispositiu prem **Continua la partida**. Si ja hi tenies la campanya oberta, l’avís et permet reprendre-la amb **Continua aquí**.
+
+![La portada de Sobirania a Windows amb la darrera partida d’Android](docs/0.10.0/portada.png)
+
+El núvol és opcional. Necessites un compte en un servidor HTTPS compatible. Les partides, amb els noms i el diari, es desen al servei que triïs i el servidor les pot llegir. Si avances per separat, podràs comparar les versions i arxivar la que deixis de banda. Consulta [què se sincronitza i com desconnectar els dispositius](docs/0.10.0/GUIA.md#partides-al-núvol).
+
+## El pols de la plaça
 
 **El pols de la plaça** et permet disputar cinc parades amb dos equips sobre els carrers d’una maqueta en 3D. Pots començar des del primer dia de campanya a **Visita 3D**. Tria entre pausa i directe. Si ja governes un estat, prova les **Maniobres**.
 
-![Els equips al voltant de la Sagrada Família en una partida de Sobirania](docs/0.9.0/pols.png)
+![El pols de la plaça davant del Parlament a Android en reprendre la ronda 5 del PC](docs/0.10.0/pols.png)
 
 ## Instal·lació
 
@@ -31,11 +45,11 @@ Prem **Desa** o **F5** per guardar la partida en una de les vuit ranures manuals
 
 **Desa → Desament ràpid** o **F6** guarda una fita. A **Partides → Fites** tens les últimes 24 fites i desaments ràpids del dispositiu. Per alliberar una ranura, entra a la fitxa i tria **Arxiva → Arxiva i allibera**. Pots tornar-hi amb **Partides → Arxivades**.
 
-![Desament ràpid i ranures manuals](docs/0.9.0/partides.png)
+![Desament ràpid i ranures manuals](docs/0.10.0/partides.png)
 
-Per passar tota la col·lecció, ves a **Partides → Trasllada → Còpia conjunta**. A l’altre dispositiu, obre el fitxer, revisa el contingut i prem **Afegeix a Arxivades**.
+El núvol inclou les partides automàtiques, les manuals i les fites de cada dispositiu. **Arxivades** i **Còpies anteriors** queden a l’aparell. Per exportar tota la col·lecció, ves a **Partides → Trasllada → Còpia conjunta**. A l’altre dispositiu, obre el fitxer, revisa el contingut i prem **Afegeix a Arxivades**.
 
-Els desaments són locals. Per passar una partida de Windows a Android o a l’inrevés, obre **Partides → Trasllada**, desa una còpia .txt o copia el codi complet i importa’l a l’altre dispositiu. Conserva el fitxer en privat perquè conté el diari de la partida.
+Per guardar una còpia independent d’una partida, obre **Partides → Trasllada**, desa una còpia .txt o copia el codi complet i importa’l a l’altre dispositiu. Conserva el fitxer en privat perquè conté el diari de la partida.
 
 ## Dades i llicències
 
@@ -43,8 +57,8 @@ L’arxiu de llengua inclou dades de l’EULP de l’Idescat i els organismes de
 
 Les decisions, els pactes i els resultats simulats són ficticis. L’arxiu electoral mostra els històrics d’[Idescat](https://www.idescat.cat/pub/?id=elepc&n=6011&geo=com). Consulta els crèdits al joc. Les [versions anteriors](https://github.com/alsolanes/sobirania-releases/releases) es conserven per a proves.
 
-Visites urbanes amb dades © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). La base de dades derivada es pot descarregar a [Carrers de Sobirania · dades ODbL](https://github.com/alsolanes/sobirania-releases/releases/download/v0.9.0/Carrers-ODbL.zip), amb la llicència [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Cartografia adaptada de les [divisions administratives de l’ICGC](https://www.icgc.cat/ca/Geoinformacio-i-mapes/Dades-i-productes/Geoinformacio-cartografica/Divisions-administratives), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Natural Earth](https://www.naturalearthdata.com/) i [Mapzen](https://registry.opendata.aws/terrain-tiles/). Llicències dins del joc i al ZIP.
+Visites urbanes amb dades © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). La base de dades derivada es pot descarregar a [Carrers de Sobirania · dades ODbL](https://github.com/alsolanes/sobirania-releases/releases/download/v0.10.0/Carrers-ODbL.zip), amb la llicència [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Cartografia adaptada de les [divisions administratives de l’ICGC](https://www.icgc.cat/ca/Geoinformacio-i-mapes/Dades-i-productes/Geoinformacio-cartografica/Divisions-administratives), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Natural Earth](https://www.naturalearthdata.com/) i [Mapzen](https://registry.opendata.aws/terrain-tiles/). Llicències dins del joc i al ZIP.
 
-Consulta l’**Atles electoral** dins del joc o baixa les [taules i criteris de recompte](https://github.com/alsolanes/sobirania-releases/releases/download/v0.9.0/Atles-electoral.zip). Els vots territorials procedeixen de la [Junta Electoral Central](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-18907), del [Govern d’Andorra](https://www.govern.ad/ca/w/les-eleccions-generals-donen-16-consellers-a-democrates-cc-aco-up-3-a-concordia-3-al-partit-socialdemocrata-progressistes-sdp-3-a-andorra-endavant-i-1-a-accio-1), del [Ministère de l’Intérieur](https://www.data.gouv.fr/datasets/donnees-des-elections-agregees) i del [Ministero dell’Interno](https://data.europa.eu/data/datasets/m_it-elezioni-politiche-2022?locale=it). Les [taules europees](https://results.elections.europa.eu/en/tools/download-datasheets/) són © European Union, 1979–2024 – Source: European Parliament. La sèrie mundial és una selecció de [V-Dem Country-Year v16](https://doi.org/10.23696/vdemds26), sota [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Consulta l’**Atles electoral** dins del joc o baixa les [taules i criteris de recompte](https://github.com/alsolanes/sobirania-releases/releases/download/v0.10.0/Atles-electoral.zip). Els vots territorials procedeixen de la [Junta Electoral Central](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-18907), del [Govern d’Andorra](https://www.govern.ad/ca/w/les-eleccions-generals-donen-16-consellers-a-democrates-cc-aco-up-3-a-concordia-3-al-partit-socialdemocrata-progressistes-sdp-3-a-andorra-endavant-i-1-a-accio-1), del [Ministère de l’Intérieur](https://www.data.gouv.fr/datasets/donnees-des-elections-agregees) i del [Ministero dell’Interno](https://data.europa.eu/data/datasets/m_it-elezioni-politiche-2022?locale=it). Les [taules europees](https://results.elections.europa.eu/en/tools/download-datasheets/) són © European Union, 1979–2024 – Source: European Parliament. La sèrie mundial és una selecció de [V-Dem Country-Year v16](https://doi.org/10.23696/vdemds26), sota [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Aquest repositori conté descàrregues, documentació i el manifest d’actualització. Els fitxers automàtics de GitHub anomenats *Source code* no inclouen el joc.
