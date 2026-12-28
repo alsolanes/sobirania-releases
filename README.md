@@ -2,30 +2,41 @@
 
 Joc d’estratègia política en català per a Windows i Android. Funda un partit, recorre les comarques i mira fins on arriben els teus suports al Parlament.
 
-## Descarrega la versió de proves 0.11.0
+## Descarrega la versió de proves 0.12.0
 
-[Windows x64 · ZIP](https://github.com/alsolanes/sobirania-releases/releases/download/v0.11.0/Sobirania-Windows.zip) · [Android · APK](https://github.com/alsolanes/sobirania-releases/releases/download/v0.11.0/Sobirania.apk) · [Canvis i requisits](https://github.com/alsolanes/sobirania-releases/releases/tag/v0.11.0)
+[Windows x64 · ZIP](https://github.com/alsolanes/sobirania-releases/releases/download/v0.12.0/Sobirania-Windows.zip) · [Android · APK](https://github.com/alsolanes/sobirania-releases/releases/download/v0.12.0/Sobirania.apk) · [Canvis i requisits](https://github.com/alsolanes/sobirania-releases/releases/tag/v0.12.0)
 
-[Guia il·lustrada del joc](docs/0.11.0/GUIA.md) · [Connecta el núvol](docs/0.11.0/GUIA.md#partides-al-núvol) · [Partides i còpies](docs/0.11.0/GUIA.md#desa-i-recupera-les-partides) · [Com guanyar crèdits](docs/0.11.0/GUIA.md#necessites-crèdits)
+[Guia il·lustrada del joc](docs/0.12.0/GUIA.md) · [Connecta el núvol](docs/0.12.0/GUIA.md#partides-al-núvol) · [Partides i còpies](docs/0.12.0/GUIA.md#desa-i-recupera-les-partides) · [Com guanyar crèdits](docs/0.12.0/GUIA.md#necessites-crèdits)
 
-![Portada de Sobirania amb Mèu I i el bitllet del repte ràpid](docs/0.11.0/portada.png)
+## Pactes de mitjanit
 
-## Que mani el gat!
+**Cinc crèdits. Sis dies. Seixanta-vuit vots.** Un partit petit et truca per oferir-te la presidència. Pots comprar temps, exigir una firma pública o segellar un acord en secret. I si el soci que et dona la majoria es fa enrere quan ja has gastat l’últim contacte?
 
-**Toca el bitllet de la portada** per encapçalar Set Vides. Tria el pelatge, posa-li una barretina, un corbatí o una corona a Mèu I i aconsegueix tres titulars amb sis daus en 3D. Després d’un dels quatre finals, pots continuar la campanya fins a les eleccions. En cinc debats, en Duc et demanarà comptes del que hagis promès.
+Entra a **Nova partida → Repte · Pactes de mitjanit**. Pots començar de seguida o crear el teu propi partit. Toca les bancades de l’hemicicle per negociar amb els grups. Després de la votació pots continuar la legislatura al govern o a l’oposició.
 
-Al **Taller** hi trobaràs quatre complements nous, insígnies i cartells personalitzables que pots desar en PNG. Per coordinar fins a 16 unitats, obre **Forces → Pla conjunt**. Pots fer que surtin alhora o que arribin juntes a la batalla.
+![L’hemicicle en 3D i una proposta de govern](docs/0.12.0/mitjanit.png)
 
-| Si vols… | Prova això |
+| Vull… | On començo |
 |---|---|
-| Guanyar escons | **Menú → Baròmetre** compara les quatre províncies. Toca una comarca investigada i obre **Informe i maniobres**. El pacte de plaça i el fitxatge d’un rival poden canviar la investidura. |
-| Fer una bogeria | **Bogeries → La Ganyota**. Proposa Rodalies a la Lluna, el Palau volant o un exèrcit de cargols. Conserva la miniatura o ven l’exclusiva i espera la resposta de la premsa. |
-| Jugar mentre el rellotge està en pausa | A **Comboi** recull caixes amb el bus de campanya. A **Forces** prova el repte amb blindats. Hi ha 96 traçats i dues maneres d’aprofitar la càrrega. |
-| Canviar-ho tot | A **Bogeries → Carta blanca**, crea una fita i activa els trucs. Amb **Majoria exprés → Estat i òrbita → Fronteres** pots canviar de règim, desplegar unitats i modificar el mapa. |
+| Jugar amb els rivals | **Passadissos** o **D**. Negocia ofertes amb termini, descobreix aliances i afronta filtracions, investigacions i crisis internes. A **Hemicicle** o **H**, busca els vots per governar. |
+| Guanyar una plaça | **De la plaça al Parlament**. Quan hi arribi el camió rival, toca’l o prem **A**. Tens tres torns i vuit punts d’energia. El vestuari i els dossiers et poden donar la victòria. També pots compartir cartell. |
+| Recórrer el país | **Vista** o **M**. Inclina la càmera, acosta’t als pobles, segueix els trens i passa a la vista nocturna. Pots consultar el relleu, el mapa polític i els topònims. |
+| Bastir una xarxa | **Territori** o **R**. Explora, competeix per les concessions, construeix sis tipus de centres i investiga. Pots assolir quatre fites per la via cultural, el comerç, l’espai i l’expansió territorial. |
+| Disputar les comarques | **Territori → Consells** o **K**. Sis rondes i dos rivals per guanyar divuit consells. Mou els delegats, revela els vots amb un dossier o demana a un soci que es retiri. |
+| Dirigir una guerra | **La república → Forces → Combat 3D**. Assaja un atac, tria un pla per als fronts i coordina les arribades. Una guerra llarga et pot costar la majoria. Revisa els vuit últims combats des de **Fronts**. |
+| Saltar-me els límits | A **Sense límits** comences amb 9.999 crèdits, totes sis recerques, exèrcit i flota. A **Bogeries → Carta blanca** pots canviar de règim, traslladar fronteres o concedir-te poders. |
 
-[Aprèn a jugar amb els daus](docs/0.11.0/GUIA.md#que-mani-el-gat) · [Entén el baròmetre](docs/0.11.0/GUIA.md#el-baròmetre) · [Guia del comboi](docs/0.11.0/GUIA.md#el-comboi) · [Canvia les fronteres](docs/0.11.0/GUIA.md#carta-blanca-i-fronteres)
+![Vista inclinada amb la Sagrada Família i el litoral de Barcelona](docs/0.12.0/relleu.png)
 
-![La maqueta d’El comboi amb blindats](docs/0.11.0/comboi.png)
+Les portaveus i els portaveus, els pactes, les traïcions, els escàndols i les decisions dels rivals són **ficció política**. L’arxiu d’eleccions identifica les dades històriques per separat.
+
+[Com sobreviure als sis dies](docs/0.12.0/GUIA.md#pactes-de-mitjanit) · [La filtració del setè dia](docs/0.12.0/GUIA.md#el-setè-dia) · [Guia del territori](docs/0.12.0/GUIA.md#territori) · [Combat en 3D](docs/0.12.0/GUIA.md#combat-en-3d) · [Proposta de futur](docs/0.12.0/DISSENY.md)
+
+## Una partida més esbojarrada
+
+Toca el **bitllet de la portada** per encapçalar Set Vides. Tria el pelatge, posa-li una barretina, un corbatí o una corona a Mèu I i aconsegueix tres titulars amb sis daus en 3D. Després d’un dels quatre finals, pots continuar la campanya fins a les eleccions. En cinc debats, en Duc et demanarà comptes del que hagis promès.
+
+[Repte de Mèu I](docs/0.12.0/GUIA.md#que-mani-el-gat) · [Baròmetre](docs/0.12.0/GUIA.md#el-baròmetre) · [Comboi](docs/0.12.0/GUIA.md#el-comboi) · [Canvia les fronteres](docs/0.12.0/GUIA.md#carta-blanca-i-fronteres)
 
 ## Del PC al mòbil
 
@@ -35,9 +46,9 @@ Al **Taller** hi trobaràs quatre complements nous, insígnies i cartells person
 2. Connecta el mateix compte de Nextcloud o la mateixa carpeta WebDAV privada als dos aparells. Revisa el recompte de partides i prem **Activa i sincronitza** a cada dispositiu.
 3. Deixa la partida en pausa i espera **Al dia**. A l’altre dispositiu prem **Continua la partida**. Si ja hi tenies la campanya oberta, l’avís et permet reprendre-la amb **Continua aquí**.
 
-Abans de canviar de pantalla, actualitza tots dos dispositius a la mateixa versió per conservar la mà de daus i els moviments del comboi.
+Abans de canviar de pantalla, actualitza tots dos dispositius a la mateixa versió per conservar les negociacions, els torns del cara a cara, les obres i els combats.
 
-El núvol és opcional. Necessites un compte en un servidor HTTPS compatible. Les partides, amb els noms i el diari, es desen al servei que triïs i el servidor les pot llegir. Si avances per separat, podràs comparar les versions i arxivar la que deixis de banda. Consulta [què se sincronitza i com desconnectar els dispositius](docs/0.11.0/GUIA.md#partides-al-núvol).
+El núvol és opcional. Necessites un compte en un servidor HTTPS compatible. Les partides, amb els noms i el diari, es desen al servei que triïs i el servidor les pot llegir. Si avances per separat, podràs comparar les versions i arxivar la que deixis de banda. Consulta [què se sincronitza i com desconnectar els dispositius](docs/0.12.0/GUIA.md#partides-al-núvol).
 
 ## El pols de la plaça
 
@@ -76,8 +87,8 @@ L’arxiu de llengua inclou dades de l’EULP de l’Idescat i els organismes de
 
 Les decisions, els pactes i els resultats simulats són ficticis. L’arxiu electoral mostra els històrics d’[Idescat](https://www.idescat.cat/pub/?id=elepc&n=6011&geo=com). Consulta els crèdits al joc. Les [versions anteriors](https://github.com/alsolanes/sobirania-releases/releases) es conserven per a proves.
 
-Visites urbanes amb dades © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). La base de dades derivada es pot descarregar a [Carrers de Sobirania · dades ODbL](https://github.com/alsolanes/sobirania-releases/releases/download/v0.11.0/Carrers-ODbL.zip), amb la llicència [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Cartografia adaptada de les [divisions administratives de l’ICGC](https://www.icgc.cat/ca/Geoinformacio-i-mapes/Dades-i-productes/Geoinformacio-cartografica/Divisions-administratives), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Natural Earth](https://www.naturalearthdata.com/) i [Mapzen](https://registry.opendata.aws/terrain-tiles/). Llicències dins del joc i al ZIP.
+Visites urbanes i elements de la xarxa territorial amb dades © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). La base de dades derivada es pot descarregar a [Carrers de Sobirania · dades ODbL](https://github.com/alsolanes/sobirania-releases/releases/download/v0.12.0/Carrers-ODbL.zip), amb la llicència [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Cartografia adaptada de les [divisions administratives de l’ICGC](https://www.icgc.cat/ca/Geoinformacio-i-mapes/Dades-i-productes/Geoinformacio-cartografica/Divisions-administratives), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Natural Earth](https://www.naturalearthdata.com/) i [Mapzen](https://registry.opendata.aws/terrain-tiles/). Llicències dins del joc i al ZIP.
 
-Consulta l’**Atles electoral** dins del joc o baixa les [taules i criteris de recompte](https://github.com/alsolanes/sobirania-releases/releases/download/v0.11.0/Atles-electoral.zip). Els vots territorials procedeixen de la [Junta Electoral Central](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-18907), del [Govern d’Andorra](https://www.govern.ad/ca/w/les-eleccions-generals-donen-16-consellers-a-democrates-cc-aco-up-3-a-concordia-3-al-partit-socialdemocrata-progressistes-sdp-3-a-andorra-endavant-i-1-a-accio-1), del [Ministère de l’Intérieur](https://www.data.gouv.fr/datasets/donnees-des-elections-agregees) i del [Ministero dell’Interno](https://data.europa.eu/data/datasets/m_it-elezioni-politiche-2022?locale=it). Les [taules europees](https://results.elections.europa.eu/en/tools/download-datasheets/) són © European Union, 1979–2024 – Source: European Parliament. La sèrie mundial és una selecció de [V-Dem Country-Year v16](https://doi.org/10.23696/vdemds26), sota [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Consulta l’**Atles electoral** dins del joc o baixa les [taules i criteris de recompte](https://github.com/alsolanes/sobirania-releases/releases/download/v0.12.0/Atles-electoral.zip). Els vots territorials procedeixen de la [Junta Electoral Central](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-18907), del [Govern d’Andorra](https://www.govern.ad/ca/w/les-eleccions-generals-donen-16-consellers-a-democrates-cc-aco-up-3-a-concordia-3-al-partit-socialdemocrata-progressistes-sdp-3-a-andorra-endavant-i-1-a-accio-1), del [Ministère de l’Intérieur](https://www.data.gouv.fr/datasets/donnees-des-elections-agregees) i del [Ministero dell’Interno](https://data.europa.eu/data/datasets/m_it-elezioni-politiche-2022?locale=it). Les [taules europees](https://results.elections.europa.eu/en/tools/download-datasheets/) són © European Union, 1979–2024 – Source: European Parliament. La sèrie mundial és una selecció de [V-Dem Country-Year v16](https://doi.org/10.23696/vdemds26), sota [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Aquest repositori conté descàrregues, documentació i el manifest d’actualització. Els fitxers automàtics de GitHub anomenats *Source code* no inclouen el joc.
