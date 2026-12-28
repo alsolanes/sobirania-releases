@@ -549,6 +549,8 @@ A **Opcions** pots ajustar música i efectes, reduir el moviment, ampliar els no
 
 Si el mòbil s’escalfa o el relleu es mou a batzegades, a **Opcions → Qualitat 3D i límit de fotogrames** tria **Estalvi · 30 fps**. Es redueix la resolució de les escenes 3D i es limita el ritme a 30 fotogrames per segon. Els noms i els botons mantenen la nitidesa. Torna a **Qualitat · 60 fps** per recuperar tot el detall. El rendiment depèn del dispositiu.
 
+A **Windows**, si el mapa es mou a batzegades amb **Qualitat · 60 fps**, prova d’obrir PowerShell a la carpeta del joc i executa `.\Sobirania.exe --disable-vsync`. Aquesta opció desactiva la sincronització vertical durant la sessió. El límit de 60 fps es manté. Pot aparèixer una línia de tall en moure la càmera. Per recuperar la sincronització, torna a obrir l’executable amb un doble clic.
+
 El segell, les peces de col·lecció, les maquetes i els daus s’han construït amb geometria pròpia. Les il·lustracions del cartell i les cartes s’han fet amb ajuda d’eines generatives. Les senyeres del joc es dibuixen amb quatre franges vermelles sobre groc. Les peces musicals i part dels efectes s’han produït amb Sound. Trobaràs més informació a **Opcions → Crèdits i fonts**.
 
 ## Dades i llicències

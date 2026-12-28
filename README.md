@@ -59,6 +59,7 @@ El núvol és opcional. Necessites un compte en un servidor HTTPS compatible. Le
 ## Instal·lació
 
 - A **Windows**, extreu el ZIP en una carpeta d’usuari i executa Sobirania.exe. L’executable no té signatura Authenticode.
+  - Si el mapa va a salts, consulta [com ajustar la fluïdesa a Windows](docs/0.12.0/GUIA.md#art-i-so).
 - A **Android**, obre l’APK i confirma la instal·lació. Es juga en horitzontal.
 - Les versions 0.1.x s’han d’actualitzar manualment. Des de la 0.2.0, el joc consulta aquest canal en obrir-se i descarrega l’actualització quan està disponible. En comprova la signatura del manifest i el resum SHA-256. A Windows s’aplica quan surts del joc. A Android cal confirmar la instal·lació. Pots desactivar la comprovació a **Versió**. Pot consumir dades mòbils.
 
