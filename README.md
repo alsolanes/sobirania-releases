@@ -1,10 +1,16 @@
-# Sobirania · Del barri al món
+# Sobirania · Al carrer
 
 Joc d’estratègia política en català per a Windows i Android. Funda un partit, fes una promesa al mercat i negocia la majoria que et farà president. Un cop al govern, qui pagarà el que has promès?
 
-## Descarrega la versió 2.0.0
+## Descarrega la versió 2.1.0
 
-[Windows x64 · ZIP](https://github.com/alsolanes/sobirania-releases/releases/download/v2.0.0/Sobirania-Windows.zip) · [Android · APK](https://github.com/alsolanes/sobirania-releases/releases/download/v2.0.0/Sobirania.apk) · [Canvis i requisits](https://github.com/alsolanes/sobirania-releases/releases/tag/v2.0.0)
+[Windows x64 · ZIP](https://github.com/alsolanes/sobirania-releases/releases/download/v2.1.0/Sobirania-Windows.zip) · [Android · APK](https://github.com/alsolanes/sobirania-releases/releases/download/v2.1.0/Sobirania.apk) · [Canvis i requisits](https://github.com/alsolanes/sobirania-releases/releases/tag/v2.1.0)
+
+[Com jugar a Al carrer](docs/2.1.0/GUIA.md) · [Novetats de la vista de joc](docs/2.1.0/DISSENY.md)
+
+![La plaça en 3D](docs/2.1.0/placa.png)
+
+### Material de la 2.0
 
 [Tres partides per començar](docs/2.0.0/PROVA.md) · [Vídeo de joc](https://github.com/alsolanes/sobirania-releases/releases/download/v2.0.0/Sobirania-2.0.mp4) · [Material de premsa](https://github.com/alsolanes/sobirania-releases/releases/download/v2.0.0/Sobirania-Premsa.zip)
 
@@ -152,8 +158,8 @@ L’arxiu de llengua inclou dades de l’EULP de l’Idescat i els organismes de
 
 Les decisions, els pactes i els resultats simulats són ficticis. L’arxiu electoral mostra els històrics d’[Idescat](https://www.idescat.cat/pub/?id=elepc&n=6011&geo=com). Consulta els crèdits al joc. Les [versions anteriors](https://github.com/alsolanes/sobirania-releases/releases) es conserven per a proves.
 
-Visites urbanes i elements de la xarxa territorial amb dades © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). La base de dades derivada es pot descarregar a [Carrers de Sobirania · dades ODbL](https://github.com/alsolanes/sobirania-releases/releases/download/v2.0.0/Carrers-ODbL.zip), amb la llicència [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Cartografia adaptada de les [divisions administratives de l’ICGC](https://www.icgc.cat/ca/Geoinformacio-i-mapes/Dades-i-productes/Geoinformacio-cartografica/Divisions-administratives), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Natural Earth](https://www.naturalearthdata.com/) i [Mapzen](https://registry.opendata.aws/terrain-tiles/). Llicències dins del joc i al ZIP.
+Visites urbanes i elements de la xarxa territorial amb dades © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). La base de dades derivada es pot descarregar a [Carrers de Sobirania · dades ODbL](https://github.com/alsolanes/sobirania-releases/releases/download/v2.1.0/Carrers-ODbL.zip), amb la llicència [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Cartografia adaptada de les [divisions administratives de l’ICGC](https://www.icgc.cat/ca/Geoinformacio-i-mapes/Dades-i-productes/Geoinformacio-cartografica/Divisions-administratives), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Natural Earth](https://www.naturalearthdata.com/) i [Mapzen](https://registry.opendata.aws/terrain-tiles/). Llicències dins del joc i al ZIP.
 
-Consulta l’**Atles electoral** dins del joc o baixa les [taules i criteris de recompte](https://github.com/alsolanes/sobirania-releases/releases/download/v2.0.0/Atles-electoral.zip). Els vots territorials procedeixen de la [Junta Electoral Central](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-18907), del [Govern d’Andorra](https://www.govern.ad/ca/w/les-eleccions-generals-donen-16-consellers-a-democrates-cc-aco-up-3-a-concordia-3-al-partit-socialdemocrata-progressistes-sdp-3-a-andorra-endavant-i-1-a-accio-1), del [Ministère de l’Intérieur](https://www.data.gouv.fr/datasets/donnees-des-elections-agregees) i del [Ministero dell’Interno](https://data.europa.eu/data/datasets/m_it-elezioni-politiche-2022?locale=it). Les [taules europees](https://results.elections.europa.eu/en/tools/download-datasheets/) són © European Union, 1979–2024 – Source: European Parliament. La sèrie mundial és una selecció de [V-Dem Country-Year v16](https://doi.org/10.23696/vdemds26), sota [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Consulta l’**Atles electoral** dins del joc o baixa les [taules i criteris de recompte](https://github.com/alsolanes/sobirania-releases/releases/download/v2.1.0/Atles-electoral.zip). Els vots territorials procedeixen de la [Junta Electoral Central](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-18907), del [Govern d’Andorra](https://www.govern.ad/ca/w/les-eleccions-generals-donen-16-consellers-a-democrates-cc-aco-up-3-a-concordia-3-al-partit-socialdemocrata-progressistes-sdp-3-a-andorra-endavant-i-1-a-accio-1), del [Ministère de l’Intérieur](https://www.data.gouv.fr/datasets/donnees-des-elections-agregees) i del [Ministero dell’Interno](https://data.europa.eu/data/datasets/m_it-elezioni-politiche-2022?locale=it). Les [taules europees](https://results.elections.europa.eu/en/tools/download-datasheets/) són © European Union, 1979–2024 – Source: European Parliament. La sèrie mundial és una selecció de [V-Dem Country-Year v16](https://doi.org/10.23696/vdemds26), sota [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Aquest repositori conté descàrregues, documentació i el manifest d’actualització. Els fitxers automàtics de GitHub anomenats *Source code* no inclouen el joc.
